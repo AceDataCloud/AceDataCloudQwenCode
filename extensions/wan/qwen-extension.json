@@ -1,0 +1,23 @@
+{
+  "name": "wan",
+  "version": "0.1.0",
+  "displayName": "Wan",
+  "description": "Create Wan videos from text or an image and retrieve results using the original task ID through Ace Data Cloud.",
+  "contextFileName": "QWEN.md",
+  "mcpServers": {
+    "wan": {
+      "command": "uvx",
+      "args": ["mcp-wan==2026.11.28.0"],
+      "env": {"ACEDATACLOUD_API_TOKEN": "${ACEDATACLOUD_WAN_TOKEN}"},
+      "includeTools": [
+        "wan_list_models",
+        "wan_list_actions",
+        "wan_list_resolutions",
+        "wan_generate_video",
+        "wan_generate_video_from_image",
+        "wan_get_task",
+        "wan_get_tasks_batch"
+      ]
+    }
+  }
+}

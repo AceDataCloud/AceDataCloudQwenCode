@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Independent native Qwen service extensions from Ace Data Cloud. Add this source to discover and install individual services.",
-    "version": "0.4.0"
+    "version": "0.5.0"
   },
   "plugins": [
     {
@@ -252,6 +252,24 @@
         "3d",
         "model-generation",
         "texturing"
+      ]
+    },
+    {
+      "name": "wan",
+      "description": "Create Wan videos from text or an image and retrieve results using the original task ID through Ace Data Cloud.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ace Data Cloud",
+        "email": "dev@acedata.cloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/WanQwenCode/tree/f6ef8175e9ace40d2025846226157d7fbeb13dac",
+      "source": "./extensions/wan",
+      "category": "video",
+      "keywords": [
+        "wan",
+        "video",
+        "text-to-video",
+        "image-to-video"
       ]
     }
   ]

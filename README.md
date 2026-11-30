@@ -16,7 +16,7 @@ Install either extension independently. Read its first-use instructions before s
 | <img src="extensions/flux/assets/icon.png" width="28" alt=""> [FLUX](https://github.com/AceDataCloud/FluxQwenCode/blob/23c44dd9c3d88dab635c868d1081f2b0329d78fe/README.md) | `flux` | `flux_list_models` |
 | <img src="extensions/tripo/assets/icon.png" width="28" alt=""> [Tripo 3D](https://github.com/AceDataCloud/TripoQwenCode/blob/2cdc55f5506c710efb0f7c747c6d0a1fff32a65c/README.md) | `tripo` | Inspect tools |
 
-## Kling and Veo video tools
+## Kling, Veo and Wan video tools
 
 Install either extension on its own. Start with the local model guide and check pricing before submitting a video.
 
@@ -24,6 +24,7 @@ Install either extension on its own. Start with the local model guide and check 
 | --- | --- | --- |
 | <img src="extensions/kling/assets/icon.png" width="28" alt=""> [Kling](https://github.com/AceDataCloud/KlingQwenCode/blob/8971d23e186de72d198afb8cbbcd5a6098c47c65/README.md) | `kling` | `kling_list_models` |
 | <img src="extensions/veo/assets/icon.png" width="28" alt=""> [Veo](https://github.com/AceDataCloud/VeoQwenCode/blob/07861206ace0314af3ef5e73ea77bee7356868e4/README.md) | `veo` | `veo_list_models` |
+| <img src="extensions/wan/assets/icon.png" width="28" alt=""> [Wan](https://github.com/AceDataCloud/WanQwenCode/blob/f6ef8175e9ace40d2025846226157d7fbeb13dac/README.md) | `wan` | `wan_list_models` |
 
 ## Search, image editing, and speech
 

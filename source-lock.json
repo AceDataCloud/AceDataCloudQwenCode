@@ -190,5 +190,18 @@
       "readme/README_zh_Hans.md": "cd93f818d85e5401f3e81477976613acf1dab2a73aa3769e7f34f03f6cd94aab"
     },
     "repo": "AceDataCloud/VeoQwenCode"
+  },
+  "wan": {
+    "commit": "f6ef8175e9ace40d2025846226157d7fbeb13dac",
+    "files": {
+      "LICENSE": "72d30730d068e067be58878959bac2450f5a05f2b2e3c365cdc13a0181635c3c",
+      "QWEN.md": "657d826609586898ebe709a04e8b2b909ba8419843d8b0c8fc29b67fc93d11f8",
+      "README.md": "1852533c5b5b2732c5e0959b00c1b6f0bf07f07469910af1dd4b16570735524d",
+      "assets/icon.png": "32d9897f4315f7f57456a47943e9f4567abe55dba10dd2e443617c89062a4aa4",
+      "commands/first-use.md": "99c28522efedefe36095fd064aa0a3659bf6709047f4177ed09fd4b901b71c5d",
+      "qwen-extension.json": "14afffc294b62b1a5e11b35348243e0ce2b1c5fb5d2c0a3efe17a90594b33330",
+      "readme/README_zh_Hans.md": "c46638637d725869cb0968b3b9982f8d9fd915a3af5d027a02d87e578ccb341b"
+    },
+    "repo": "AceDataCloud/WanQwenCode"
   }
 }
