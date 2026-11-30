@@ -526,5 +526,45 @@
     "transport": "stdio",
     "icon": "https://github.com/AceDataCloud/TripoQwenCode/blob/2cdc55f5506c710efb0f7c747c6d0a1fff32a65c/assets/icon.png",
     "icon_path": "assets/icon.png"
+  },
+  {
+    "repo": "WanQwenCode",
+    "slug": "wan",
+    "brand": "Wan",
+    "description": "Create Wan videos from text or an image and retrieve results using the original task ID through Ace Data Cloud.",
+    "cn": "使用 Wan 将文字或图片生成视频，并通过原任务 ID 查询结果。",
+    "endpoint": "wan",
+    "mcp_repo": "WanMCP",
+    "package": "mcp-wan",
+    "package_version": "2026.11.28.0",
+    "tools": [
+      "wan_list_models",
+      "wan_list_actions",
+      "wan_list_resolutions",
+      "wan_generate_video",
+      "wan_generate_video_from_image",
+      "wan_get_task",
+      "wan_get_tasks_batch"
+    ],
+    "info": "wan_list_models",
+    "api": [
+      "/wan/videos",
+      "/wan/tasks"
+    ],
+    "keywords": [
+      "wan",
+      "video",
+      "text-to-video",
+      "image-to-video"
+    ],
+    "env": "ACEDATACLOUD_WAN_TOKEN",
+    "name": "wan",
+    "head": "f6ef8175e9ace40d2025846226157d7fbeb13dac",
+    "pr": "https://github.com/AceDataCloud/WanQwenCode/pull/1",
+    "version": "0.1.0",
+    "release": "https://github.com/AceDataCloud/WanQwenCode/releases/tag/v0.1.0",
+    "transport": "stdio",
+    "icon": "https://github.com/AceDataCloud/WanQwenCode/blob/f6ef8175e9ace40d2025846226157d7fbeb13dac/assets/icon.png",
+    "icon_path": "assets/icon.png"
   }
 ]

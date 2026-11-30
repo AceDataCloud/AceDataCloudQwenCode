@@ -16,7 +16,7 @@ Qwen Code 0.28.7 的扩展列表显示安装标识。例如产品 **Suno** 仍�
 | <img src="extensions/flux/assets/icon.png" width="28" alt=""> [FLUX](https://github.com/AceDataCloud/FluxQwenCode/blob/23c44dd9c3d88dab635c868d1081f2b0329d78fe/readme/README_zh_Hans.md) | `flux` | `flux_list_models` |
 | <img src="extensions/tripo/assets/icon.png" width="28" alt=""> [Tripo 3D](https://github.com/AceDataCloud/TripoQwenCode/blob/2cdc55f5506c710efb0f7c747c6d0a1fff32a65c/readme/README_zh_Hans.md) | `tripo` | 查看工具说明 |
 
-## Kling 和 Veo 独立视频工具
+## Kling、Veo 和 Wan 独立视频工具
 
 按需选择一个扩展。先查看本地模型信息，确认价格后再提交视频生成。
 
@@ -24,6 +24,7 @@ Qwen Code 0.28.7 的扩展列表显示安装标识。例如产品 **Suno** 仍�
 | --- | --- | --- |
 | <img src="extensions/kling/assets/icon.png" width="28" alt=""> [Kling](https://github.com/AceDataCloud/KlingQwenCode/blob/8971d23e186de72d198afb8cbbcd5a6098c47c65/readme/README_zh_Hans.md) | `kling` | `kling_list_models` |
 | <img src="extensions/veo/assets/icon.png" width="28" alt=""> [Veo](https://github.com/AceDataCloud/VeoQwenCode/blob/07861206ace0314af3ef5e73ea77bee7356868e4/readme/README_zh_Hans.md) | `veo` | `veo_list_models` |
+| <img src="extensions/wan/assets/icon.png" width="28" alt=""> [Wan](https://github.com/AceDataCloud/WanQwenCode/blob/f6ef8175e9ace40d2025846226157d7fbeb13dac/readme/README_zh_Hans.md) | `wan` | `wan_list_models` |
 
 ## 搜索、图像编辑和语音
 
