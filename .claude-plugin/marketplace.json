@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Independent native Qwen service extensions from Ace Data Cloud. Add this source to discover and install individual services.",
-    "version": "0.5.1"
+    "version": "0.6.0"
   },
   "plugins": [
     {
@@ -270,6 +270,62 @@
         "video",
         "text-to-video",
         "image-to-video"
+      ]
+    },
+    {
+      "name": "midjourney",
+      "description": "Create and edit Midjourney images and videos through Ace Data Cloud, and retrieve the original task. Existing Midjourney service access is required.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ace Data Cloud",
+        "email": "dev@acedata.cloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/MidjourneyQwenCode/tree/29cf5ac0825f670513fc564755689e3ced3dbeef",
+      "source": "./extensions/midjourney",
+      "category": "image",
+      "keywords": [
+        "midjourney",
+        "image",
+        "video",
+        "generation",
+        "editing"
+      ]
+    },
+    {
+      "name": "qwen-image",
+      "description": "Generate or edit Qwen Image images through Ace Data Cloud and retrieve the original task.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ace Data Cloud",
+        "email": "dev@acedata.cloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/QwenImageQwenCode/tree/52540475f273f1e6020d9d6bfb388eeba03fb770",
+      "source": "./extensions/qwen-image",
+      "category": "image",
+      "keywords": [
+        "qwen",
+        "qwen-image",
+        "image",
+        "generation",
+        "editing"
+      ]
+    },
+    {
+      "name": "minimax-h3",
+      "description": "Create MiniMax H3 videos through Ace Data Cloud and manage the original task.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ace Data Cloud",
+        "email": "dev@acedata.cloud"
+      },
+      "homepage": "https://github.com/AceDataCloud/MinimaxQwenCode/tree/6e53b4cc7efe862a809a1423f2d31fc9fee427e2",
+      "source": "./extensions/minimax-h3",
+      "category": "video",
+      "keywords": [
+        "minimax",
+        "minimax-h3",
+        "video",
+        "generation"
       ]
     }
   ]

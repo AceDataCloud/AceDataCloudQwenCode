@@ -1,0 +1,36 @@
+{
+  "name": "midjourney",
+  "version": "0.1.0",
+  "displayName": "Midjourney",
+  "description": "Create and edit Midjourney images and videos through Ace Data Cloud, and retrieve the original task.",
+  "contextFileName": "QWEN.md",
+  "mcpServers": {
+    "midjourney": {
+      "command": "uvx",
+      "args": [
+        "mcp-midjourney==2026.12.3.0"
+      ],
+      "env": {
+        "ACEDATACLOUD_API_TOKEN": "${ACEDATACLOUD_MIDJOURNEY_TOKEN}"
+      },
+      "includeTools": [
+        "midjourney_describe",
+        "midjourney_edit",
+        "midjourney_imagine",
+        "midjourney_transform",
+        "midjourney_blend",
+        "midjourney_with_reference",
+        "midjourney_list_actions",
+        "midjourney_get_prompt_guide",
+        "midjourney_list_transform_actions",
+        "midjourney_get_seed",
+        "midjourney_shorten",
+        "midjourney_get_task",
+        "midjourney_get_tasks_batch",
+        "midjourney_translate",
+        "midjourney_generate_video",
+        "midjourney_extend_video"
+      ]
+    }
+  }
+}

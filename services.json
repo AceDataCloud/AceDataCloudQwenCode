@@ -566,5 +566,143 @@
     "transport": "stdio",
     "icon": "https://github.com/AceDataCloud/WanQwenCode/blob/f6ef8175e9ace40d2025846226157d7fbeb13dac/assets/icon.png",
     "icon_path": "assets/icon.png"
+  },
+  {
+    "repo": "MidjourneyQwenCode",
+    "slug": "midjourney",
+    "brand": "Midjourney",
+    "cn": "使用已有服务权限创建或编辑 Midjourney 图片、视频并查询原任务。",
+    "endpoint": "midjourney",
+    "mcp_repo": "MidjourneyMCP",
+    "package": "mcp-midjourney",
+    "package_version": "2026.12.3.0",
+    "info": "midjourney_list_actions",
+    "api": [
+      "/midjourney/imagine",
+      "/midjourney/describe",
+      "/midjourney/edits",
+      "/midjourney/videos",
+      "/midjourney/translate",
+      "/midjourney/seed",
+      "/midjourney/shorten",
+      "/midjourney/tasks"
+    ],
+    "keywords": [
+      "midjourney",
+      "image",
+      "video",
+      "generation",
+      "editing"
+    ],
+    "env": "ACEDATACLOUD_MIDJOURNEY_TOKEN",
+    "head": "29cf5ac0825f670513fc564755689e3ced3dbeef",
+    "description": "Create and edit Midjourney images and videos through Ace Data Cloud, and retrieve the original task.",
+    "tools": [
+      "midjourney_describe",
+      "midjourney_edit",
+      "midjourney_imagine",
+      "midjourney_transform",
+      "midjourney_blend",
+      "midjourney_with_reference",
+      "midjourney_list_actions",
+      "midjourney_get_prompt_guide",
+      "midjourney_list_transform_actions",
+      "midjourney_get_seed",
+      "midjourney_shorten",
+      "midjourney_get_task",
+      "midjourney_get_tasks_batch",
+      "midjourney_translate",
+      "midjourney_generate_video",
+      "midjourney_extend_video"
+    ],
+    "name": "midjourney",
+    "version": "0.1.0",
+    "pr": "https://github.com/AceDataCloud/MidjourneyQwenCode/pull/1",
+    "release": "https://github.com/AceDataCloud/MidjourneyQwenCode/releases/tag/v0.1.0",
+    "transport": "stdio",
+    "icon_path": "assets/icon.png",
+    "icon": "https://github.com/AceDataCloud/MidjourneyQwenCode/blob/29cf5ac0825f670513fc564755689e3ced3dbeef/assets/icon.png"
+  },
+  {
+    "repo": "QwenImageQwenCode",
+    "slug": "qwen-image",
+    "brand": "Qwen Image",
+    "cn": "使用 Qwen Image 生成或编辑图片并查询原任务。",
+    "endpoint": "qwen-image",
+    "mcp_repo": "QwenImageMCP",
+    "package": "mcp-qwen-image",
+    "package_version": "2026.11.30.1",
+    "info": "qwen_image_list_models",
+    "api": [
+      "/qwen-image/images",
+      "/qwen-image/tasks"
+    ],
+    "keywords": [
+      "qwen",
+      "qwen-image",
+      "image",
+      "generation",
+      "editing"
+    ],
+    "env": "ACEDATACLOUD_QWEN_IMAGE_TOKEN",
+    "head": "52540475f273f1e6020d9d6bfb388eeba03fb770",
+    "description": "Generate or edit Qwen Image images through Ace Data Cloud and retrieve the original task.",
+    "tools": [
+      "qwen_image_generate",
+      "qwen_image_edit",
+      "qwen_image_list_models",
+      "qwen_image_get_task",
+      "qwen_image_get_tasks_batch"
+    ],
+    "name": "qwen-image",
+    "version": "0.1.0",
+    "pr": "https://github.com/AceDataCloud/QwenImageQwenCode/pull/1",
+    "release": "https://github.com/AceDataCloud/QwenImageQwenCode/releases/tag/v0.1.0",
+    "transport": "stdio",
+    "icon_path": "assets/icon.png",
+    "icon": "https://github.com/AceDataCloud/QwenImageQwenCode/blob/52540475f273f1e6020d9d6bfb388eeba03fb770/assets/icon.png"
+  },
+  {
+    "repo": "MinimaxQwenCode",
+    "slug": "minimax-h3",
+    "brand": "MiniMax H3",
+    "cn": "使用 MiniMax H3 创建视频并管理原任务。",
+    "endpoint": "minimax",
+    "mcp_repo": "MinimaxMCP",
+    "package": "mcp-minimax",
+    "package_version": "2026.11.30.3",
+    "info": "minimax_list_models",
+    "api": [
+      "/minimax/videos",
+      "/minimax/tasks"
+    ],
+    "keywords": [
+      "minimax",
+      "minimax-h3",
+      "video",
+      "generation"
+    ],
+    "env": "ACEDATACLOUD_MINIMAX_TOKEN",
+    "head": "6e53b4cc7efe862a809a1423f2d31fc9fee427e2",
+    "description": "Create MiniMax H3 videos through Ace Data Cloud and manage the original task.",
+    "tools": [
+      "minimax_list_models",
+      "minimax_list_actions",
+      "minimax_list_tasks",
+      "minimax_get_task",
+      "minimax_get_tasks_batch",
+      "minimax_delete_task",
+      "minimax_generate_video_from_text",
+      "minimax_generate_video_from_images",
+      "minimax_generate_video_from_audio",
+      "minimax_generate_video"
+    ],
+    "name": "minimax-h3",
+    "version": "0.1.0",
+    "pr": "https://github.com/AceDataCloud/MinimaxQwenCode/pull/1",
+    "release": "https://github.com/AceDataCloud/MinimaxQwenCode/releases/tag/v0.1.0",
+    "transport": "stdio",
+    "icon_path": "assets/icon.png",
+    "icon": "https://github.com/AceDataCloud/MinimaxQwenCode/blob/6e53b4cc7efe862a809a1423f2d31fc9fee427e2/assets/icon.png"
   }
 ]

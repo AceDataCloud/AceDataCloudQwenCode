@@ -46,8 +46,10 @@ Qwen Code 0.28.7 的扩展列表显示安装标识。例如产品 **Suno** 仍�
 五项媒体扩展仍为预发行版，具体版本见各自的发布页。在 `/extensions manage` 的 Discover 中选择作者为 Ace Data Cloud 的扩展。
 
 ```bash
-qwen extensions sources add https://raw.githubusercontent.com/AceDataCloud/AceDataCloudQwenCode/main/.claude-plugin/marketplace.json
+qwen extensions sources add https://github.com/AceDataCloud/AceDataCloudQwenCode
 ```
+
+请使用仓库 URL。Qwen Code 0.29.0 可以添加 raw JSON 来源，但无法通过该 raw URL 安装其中的相对路径条目；如之前添加过 raw 来源，请先移除并改用仓库 URL。
 
 - <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> **Suno**：[SunoQwenCode 中文教程](https://github.com/AceDataCloud/SunoQwenCode/blob/204b5fa4de182034cdbcdbcabe4d1322d198d010/readme/README_zh_Hans.md)，实现 PR https://github.com/AceDataCloud/SunoQwenCode/pull/2。
 - <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> **Seedance**：[SeedanceQwenCode 中文教程](https://github.com/AceDataCloud/SeedanceQwenCode/blob/0ef2ab61852f341aaa74b169699c52a8f1f12ee0/readme/README_zh_Hans.md)，实现 PR https://github.com/AceDataCloud/SeedanceQwenCode/pull/2。
@@ -68,6 +70,18 @@ GPT Image 需要 **uv/uvx 与 Python 3.10+**，复用已发布 `mcp-openai-pro==
 安装免费，模型对话与媒体操作按自己的应用计费。首次生成前选定模型、参数和预算并授权；保存 task_id，原 ID 查询直到终态成功且媒体可用，不因 pending 重新生成，不自动换模型。当前没有本批扩展的 Qwen 付费结果或营收数据。
 
 这些工具扩展不等于内置 LLM 服务商；原生 Ace Provider 仍按 Qwen 官方背书准入另行申请。官方默认目录收录、正常公开安装、业务执行、终态账单、注册/付费分别验收，不能互相替代。
+
+## Midjourney、Qwen Image 与 MiniMax H3
+
+三项服务可独立安装，均通过 `uvx` 启动固定版本的本地 MCP 包；各自的环境变量和密钥设置见对应教程。
+
+| 服务及教程 | 安装 ID | 本地指南工具 | 工具数 |
+| --- | --- | --- | --- |
+| <img src="extensions/midjourney/assets/icon.png" width="28" alt=""> [Midjourney](https://github.com/AceDataCloud/MidjourneyQwenCode/tree/29cf5ac0825f670513fc564755689e3ced3dbeef) | `midjourney` | `midjourney_list_actions` | 16 |
+| <img src="extensions/qwen-image/assets/icon.png" width="28" alt=""> [Qwen Image](https://github.com/AceDataCloud/QwenImageQwenCode/tree/52540475f273f1e6020d9d6bfb388eeba03fb770) | `qwen-image` | `qwen_image_list_models` | 5 |
+| <img src="extensions/minimax-h3/assets/icon.png" width="28" alt=""> [MiniMax H3](https://github.com/AceDataCloud/MinimaxQwenCode/tree/6e53b4cc7efe862a809a1423f2d31fc9fee427e2) | `minimax-h3` | `minimax_list_models` | 10 |
+
+Midjourney 目前不在 Ace Data Cloud 公开服务目录中，需要账号已有服务权限。MiniMax 删除任务前须确认任务 ID 并取得明确同意。
 
 ## 凭据存储与已验证平台边界
 

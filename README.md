@@ -47,6 +47,18 @@ The five media extensions that use native credential settings remain prereleases
 
 [简体中文](README_zh_Hans.md) · [Official Qwen source/discovery documentation](https://qwenlm.github.io/qwen-code-docs/en/users/extension/introduction/#managing-marketplace-sources)
 
+## Midjourney, Qwen Image and MiniMax H3
+
+Install each service independently. These extensions run pinned local MCP packages through `uvx` and use the service-specific environment token described in each guide.
+
+| Service and setup guide | Install ID | Local guide tool | Included tools |
+| --- | --- | --- | --- |
+| <img src="extensions/midjourney/assets/icon.png" width="28" alt=""> [Midjourney](https://github.com/AceDataCloud/MidjourneyQwenCode/tree/29cf5ac0825f670513fc564755689e3ced3dbeef) | `midjourney` | `midjourney_list_actions` | 16 |
+| <img src="extensions/qwen-image/assets/icon.png" width="28" alt=""> [Qwen Image](https://github.com/AceDataCloud/QwenImageQwenCode/tree/52540475f273f1e6020d9d6bfb388eeba03fb770) | `qwen-image` | `qwen_image_list_models` | 5 |
+| <img src="extensions/minimax-h3/assets/icon.png" width="28" alt=""> [MiniMax H3](https://github.com/AceDataCloud/MinimaxQwenCode/tree/6e53b4cc7efe862a809a1423f2d31fc9fee427e2) | `minimax-h3` | `minimax_list_models` | 10 |
+
+Midjourney is currently outside the public Ace Data Cloud service catalog and requires existing service access. MiniMax task deletion requires explicit confirmation of the task ID.
+
 ## Credential storage and verified platform boundary
 
 **Wait for an official Qwen release containing [fix #14544](https://github.com/QwenLM/qwen-code/pull/14544) before using one of these five stored-setting extensions with a real token.** Qwen0.25.2 is the installation baseline, not a fixed authenticated-runtime version. No fixed release version has been verified yet.
@@ -66,9 +78,11 @@ The installer records the selected backend in `.qwen-extension-settings.json`; n
 ## Add the source and discover a service
 
 ```bash
-qwen extensions sources add https://raw.githubusercontent.com/AceDataCloud/AceDataCloudQwenCode/main/.claude-plugin/marketplace.json
+qwen extensions sources add https://github.com/AceDataCloud/AceDataCloudQwenCode
 qwen extensions sources list
 ```
+
+Use the repository URL for this catalog. In Qwen Code 0.29.0, a raw JSON source can be added, but installing its relative entries through the raw URL fails. If you previously added that source, remove it and add the repository URL instead.
 
 Open Qwen and run `/extensions manage` → **Discover**. Search `suno`, `seedance`, `happyhorse`, `gpt image`, or `nano banana`, review the author **Ace Data Cloud** and selected service, then install that entry. Entries carry relevant service terms in names/descriptions rather than claiming search rankings or invented install counts. Some search UI builds match names/descriptions; keywords are supplementary metadata.
 
