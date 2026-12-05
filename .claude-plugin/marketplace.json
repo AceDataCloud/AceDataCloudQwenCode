@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Independent native Qwen service extensions from Ace Data Cloud. Add this source to discover and install individual services.",
-    "version": "0.5.0"
+    "version": "0.5.1"
   },
   "plugins": [
     {
@@ -52,12 +52,12 @@
     {
       "name": "happyhorse-by-ace-data-cloud",
       "description": "Generate and edit HappyHorse videos through Ace Data Cloud; retrieve the original task. Source prerelease: official Qwen native credential fix #14544 is not released; synthetic setup only.",
-      "version": "0.1.0-rc.3",
+      "version": "0.1.0-rc.4",
       "author": {
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/HappyHorseQwenCode/tree/841a0fcf080b0f36983395eb8654f8622c053bf4",
+      "homepage": "https://github.com/AceDataCloud/HappyHorseQwenCode/tree/29b40d70ead7e0e4278bbb63b3fdf6c213bf7844",
       "source": "./extensions/happyhorse",
       "category": "video",
       "keywords": [
@@ -167,12 +167,12 @@
     {
       "name": "fish-audio-by-ace-data-cloud",
       "description": "Generate speech with Fish Audio through Ace Data Cloud and check an existing task. Read the local usage guide before synthesis.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": {
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/FishAudioQwenCode/tree/d5b5c31ea735538940d105ff2f1f6fc7555465be",
+      "homepage": "https://github.com/AceDataCloud/FishAudioQwenCode/tree/99795fae0704e6aab5e9bd04b7638c951157616b",
       "source": "./extensions/fish",
       "category": "audio",
       "keywords": [
