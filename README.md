@@ -34,14 +34,14 @@ These three native extensions start a pinned MCP package locally with `uvx`. Giv
 | --- | --- | --- | --- |
 | <img src="extensions/serp/assets/icon.png" width="28" alt=""> [Google Search](https://github.com/AceDataCloud/SerpQwenCode/tree/ab01b0bbdd1920d00b3aab693d9e203eb1a68e75) | `google-search-by-ace-data-cloud` | `serp_list_search_types` | 6 |
 | <img src="extensions/seedream/assets/icon.png" width="28" alt=""> [Seedream](https://github.com/AceDataCloud/SeedreamQwenCode/tree/8ce06723fa88dad66050a8c274fd398300bdfcd3) | `seedream-by-ace-data-cloud` | `seedream_list_models` | 6 |
-| <img src="extensions/fish/assets/icon.png" width="28" alt=""> [Fish Audio](https://github.com/AceDataCloud/FishAudioQwenCode/tree/d5b5c31ea735538940d105ff2f1f6fc7555465be) | `fish-audio-by-ace-data-cloud` | `fish_get_usage_guide` | 4 |
+| <img src="extensions/fish/assets/icon.png" width="28" alt=""> [Fish Audio](https://github.com/AceDataCloud/FishAudioQwenCode/tree/99795fae0704e6aab5e9bd04b7638c951157616b) | `fish-audio-by-ace-data-cloud` | `fish_get_usage_guide` | 4 |
 
 <img src="extensions/acemusic/_assets/icon.png" width="28" alt=""> ACE Music uses a process-environment token injected through your secret manager. Qwen Code 0.28.3 was verified to install the extension and attach that token to MCP initialization against a loopback receiver. The historical native *stored setting* limitation below applies to the older five packages. [ACE Music extension at its catalog revision](https://github.com/AceDataCloud/ACEMusicQwenCode/tree/607eaf57585f6c960152ede947e769ac4c8cfe1f)
 
 **Runtime blocker / 运行阻塞（2026-10-18）:** Qwen 0.25.2 stores the native sensitive setting but does not expand it into MCP HTTP Headers or stdio environment references. Upstream confirmed: https://github.com/QwenLM/qwen-code/issues/14532 . These candidates are not yet ready for real authenticated media calls; install/discovery alone is not success. 原生敏感设置加载修复未发布前，不声称可鉴权调用。
 
 
-Search by the service you need, and install only that extension. This is a supplementary source catalog, not an all-in-one plugin and not an official Qwen default marketplace. Each extension has its own source, sensitive credential prompt and review PR.
+Search by the service you need, and install only that extension. This is a supplementary source catalog, not an all-in-one plugin and not an official Qwen default marketplace. Each extension has its own source, credential setup and review PR.
 
 The five media extensions that use native credential settings remain prereleases. Each pinned service README links to its release and describes the current Qwen runtime requirement.
 
@@ -51,13 +51,13 @@ The five media extensions that use native credential settings remain prereleases
 
 **Wait for an official Qwen release containing [fix #14544](https://github.com/QwenLM/qwen-code/pull/14544) before using one of these five stored-setting extensions with a real token.** Qwen0.25.2 is the installation baseline, not a fixed authenticated-runtime version. No fixed release version has been verified yet.
 
-A [validation-only fork run](https://github.com/AceDataCloud/qwen-code/actions/runs/39109190158) built the owning core package at the exact fix candidate and exercised saved settings through Qwen's real MCP transport to localhost, without forcing a backend:
+A [historical validation-only fork run](https://github.com/AceDataCloud/qwen-code/actions/runs/39109190158) built the owning core package at an earlier fix candidate and exercised saved settings through Qwen's real MCP transport to localhost, without forcing a backend:
 
 | Environment | Selected backend | Evidence |
 |---|---|---|
 | Windows Server2022 x64, Node22.23.3 | System credential store (`keychain` through keytar) | 26 checks PASS, including stored Token → extension Header → localhost initialize. This covers the hosted runner session, not every user's permission or lock state. |
 | Linux x64, Node22.23.3 | Qwen's normal `encrypted_file` fallback | 25 checks PASS. The runner's system Secret Service was unavailable; this does not validate Linux Keychain. |
-| macOS arm64, Node22.23.3 | Real system Keychain; follow-up 26 checks PASS | The original matrix failed at a workspace path alias. [Focused fix verification](https://github.com/AceDataCloud/qwen-code/actions/runs/39120588598) passes user/workspace/untrusted Header handshakes after canonical path identity. Fix candidate is now head6b5db858; it remains unreleased. The old matrix failure stays recorded. |
+| macOS arm64, Node22.23.3 | Real system Keychain; follow-up 26 checks PASS | The original matrix failed at a workspace path alias. [Focused fix verification](https://github.com/AceDataCloud/qwen-code/actions/runs/39120588598) passes user/workspace/untrusted Header handshakes after canonical path identity. That candidate was not an official release; see the linked PR for the current head. The old matrix failure stays recorded. |
 
 These additional Windows/Linux checks build core and use its real storage/manager/transport; they do not replace a full Windows/Linux interactive CLI test or prove a released fix. Existing macOS source-built CLI checks remain separately recorded.
 
@@ -72,7 +72,7 @@ qwen extensions sources list
 
 Open Qwen and run `/extensions manage` → **Discover**. Search `suno`, `seedance`, `happyhorse`, `gpt image`, or `nano banana`, review the author **Ace Data Cloud** and selected service, then install that entry. Entries carry relevant service terms in names/descriptions rather than claiming search rankings or invented install counts. Some search UI builds match names/descriptions; keywords are supplementary metadata.
 
-Use the direct JSON URL above. Each entry points to an HTTPS immutable native extension archive; this preserves the `qwen-extension.json` sensitive-settings flow. Installing the entire catalog as a Claude plugin would use a different converter and is not this path.
+The catalog contains relative snapshots pinned to each service source. Marketplace conversion does not import native `settings`; for an older extension that needs that prompt, install its individual repository directly and follow its prerelease guidance.
 
 ## Independent service packages
 
@@ -80,7 +80,7 @@ Use the direct JSON URL above. Each entry points to an HTTPS immutable native ex
 |---|---|---|
 | <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> Suno | [SunoQwenCode](https://github.com/AceDataCloud/SunoQwenCode/tree/204b5fa4de182034cdbcdbcabe4d1322d198d010) | https://github.com/AceDataCloud/SunoQwenCode/pull/2 |
 | <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> Seedance | [SeedanceQwenCode](https://github.com/AceDataCloud/SeedanceQwenCode/tree/0ef2ab61852f341aaa74b169699c52a8f1f12ee0) | https://github.com/AceDataCloud/SeedanceQwenCode/pull/2 |
-| <img src="extensions/happyhorse/_assets/icon.jpg" width="28" alt=""> HappyHorse | [HappyHorseQwenCode](https://github.com/AceDataCloud/HappyHorseQwenCode/tree/841a0fcf080b0f36983395eb8654f8622c053bf4) | https://github.com/AceDataCloud/HappyHorseQwenCode/pull/2 |
+| <img src="extensions/happyhorse/_assets/icon.png" width="28" alt=""> HappyHorse | [HappyHorseQwenCode](https://github.com/AceDataCloud/HappyHorseQwenCode/tree/29b40d70ead7e0e4278bbb63b3fdf6c213bf7844) | https://github.com/AceDataCloud/HappyHorseQwenCode/pull/2 |
 | <img src="extensions/gpt-image/_assets/icon.png" width="28" alt=""> GPT Image | [GPTImageQwenCode](https://github.com/AceDataCloud/GPTImageQwenCode/tree/b4cbfeab4061c669d97fc400fea25d53c8027f8c) | https://github.com/AceDataCloud/GPTImageQwenCode/pull/3 |
 | <img src="extensions/nano-banana/_assets/icon.jpg" width="28" alt=""> Nano Banana | [NanoBananaQwenCode](https://github.com/AceDataCloud/NanoBananaQwenCode/tree/f4ed7441f2ea442201e4c87f20643f29c1879551) | https://github.com/AceDataCloud/NanoBananaQwenCode/pull/2 |
 

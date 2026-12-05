@@ -1,6 +1,6 @@
 # Fish Audio
 
-![Fish Audio](assets/icon.png)
+<img src="assets/icon.png" alt="Fish Audio" width="32">
 
 Generate speech with Fish Audio through Ace Data Cloud and check an existing task. Read the local usage guide before synthesis.
 
