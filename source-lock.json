@@ -88,6 +88,32 @@
     },
     "repo": "AceDataCloud/KlingQwenCode"
   },
+  "midjourney": {
+    "commit": "29cf5ac0825f670513fc564755689e3ced3dbeef",
+    "files": {
+      "LICENSE": "72d30730d068e067be58878959bac2450f5a05f2b2e3c365cdc13a0181635c3c",
+      "QWEN.md": "70994a9ec4fccc8e4e4c7ddbd1fdfdfb0c3103e8e0741987b691a267bfe8b45d",
+      "README.md": "c8e30dc036a38f6bc260cd3bf6d333bc5c758e99c51dc739ebaf62e08e2b7525",
+      "assets/icon.png": "6fe0ba60d32bd4f6da7ead89c0a3d8d318261ad08e02a619bd87a91d2218cb92",
+      "commands/midjourney-guide.md": "06b367d203a1bcc9e1b25983e7945f1122038d62858db05535c4eed4c7882b1a",
+      "qwen-extension.json": "3657d3dd817c03f697e64c59fff060171d17fd05092b928d8711038dc08d1101",
+      "readme/README_zh_Hans.md": "795189bc2e7dc25077e2a9e13cf617be5696559f6e78deb29790971bfc40d415"
+    },
+    "repo": "AceDataCloud/MidjourneyQwenCode"
+  },
+  "minimax-h3": {
+    "commit": "6e53b4cc7efe862a809a1423f2d31fc9fee427e2",
+    "files": {
+      "LICENSE": "72d30730d068e067be58878959bac2450f5a05f2b2e3c365cdc13a0181635c3c",
+      "QWEN.md": "33f575b850f02a470e1771f3042c8b96b30300207cbedc0d2c7807bce4173963",
+      "README.md": "2398499423cfc3473b9d52690ecc2529121b67b92685a07ff3d9c8899b79d563",
+      "assets/icon.png": "154514d088b3a8d98d1279f6ede93fd5b593a21038f4530ea1bb551a8045ed02",
+      "commands/minimax-h3-guide.md": "97d70009bf1da2c408a16ddf97ad4f57f6ecbda8a829efef744ec325f3080715",
+      "qwen-extension.json": "c36bc701c36220c4aadcc35b36de6209a8a4a796f0c828415665667e55b5719b",
+      "readme/README_zh_Hans.md": "c81ed8455a9dcfb3eed658ad261702d2b8fea0fa6b9629d5f5211c907a13afba"
+    },
+    "repo": "AceDataCloud/MinimaxQwenCode"
+  },
   "nano-banana": {
     "commit": "f4ed7441f2ea442201e4c87f20643f29c1879551",
     "files": {
@@ -105,6 +131,19 @@
       "readme/README_zh_Hans.md": "6d3ec8560c1389770d85945282a0b4c6370e60e275d22c7812245fae99345c78"
     },
     "repo": "AceDataCloud/NanoBananaQwenCode"
+  },
+  "qwen-image": {
+    "commit": "52540475f273f1e6020d9d6bfb388eeba03fb770",
+    "files": {
+      "LICENSE": "72d30730d068e067be58878959bac2450f5a05f2b2e3c365cdc13a0181635c3c",
+      "QWEN.md": "c8c0cf648ba5a22a0267d64091da157994d9c0252d2cfd6a806f248cacecf088",
+      "README.md": "1597049a82642d15cdbb4a916787205138ffd6c0f3a8aae2e25fc6c7844cfa60",
+      "assets/icon.png": "20a1e4fe844e2007e9fb9ae16bff721304c12f07bb09629fd99649a3c20d2d2d",
+      "commands/qwen-image-guide.md": "175f54fbfd09a141e3d5050b303b86216d7c93c9b88b7385ae5607279e3aaa35",
+      "qwen-extension.json": "c36a7d9128c1287269a68d636fc71b1ed894111a8c1aac1de149b237eeb4163c",
+      "readme/README_zh_Hans.md": "82ff580413fef711c2f9b553d2a10c322590936bfe3119b85581559c274b0c83"
+    },
+    "repo": "AceDataCloud/QwenImageQwenCode"
   },
   "seedance": {
     "commit": "0ef2ab61852f341aaa74b169699c52a8f1f12ee0",
