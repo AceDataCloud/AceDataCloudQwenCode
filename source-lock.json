@@ -39,39 +39,37 @@
     "repo": "AceDataCloud/FluxQwenCode"
   },
   "gpt-image": {
-    "commit": "649c3aa56fabda7a1ff7e14dadbc5beaf698f00d",
+    "commit": "205bcd926f450819919ef4163875548d9bb55459",
     "files": {
       "LICENSE": "68a35d40b260157f66e583867b05233fd44a277c7164071965f93eff4c17f852",
       "QWEN.md": "8362a779a6cc54e7513da3c4c20a94de6c24ab89c5cc310192955e7a95c88fa7",
-      "README.md": "6dfbf73460f60758764710aef78d5b97645f7d03612b168004c3a31b0052a2b2",
+      "README.md": "b20468fef37527bf419c2763099ec6722742d8363bd5b6849633728016f35a44",
       "_assets/icon.png": "b525d3451af82c229d95402f91a20e74bd8b738c75b77c12a2592cb1d02b344f",
-      "_assets/tutorial/SOURCES.json": "919e973548adaf6a98236e3331c8bc0ba0168b2802736c04a4bf7eab169109f7",
-      "_assets/tutorial/create-api-key-en.png": "977c06780b36ca33f2fb3ba546e2594efe5895400e4cb58d842eb564c3bb09da",
+      "_assets/tutorial/SOURCES.json": "c5290c976b46d0d101c802665cacb47169c5b113b8e7bf0d97f31dd26eb54bec",
       "_assets/tutorial/get-api-key-en.png": "b63787f2bd15af82fef9ab61c99e11c454355ac86e91f7f94559386b795069b7",
       "_assets/tutorial/qwen-provider-preview.png": "57ecc3320c6f7d941c98475b498dcf29f235a2300c0fed4349671682ca8a2cc0",
       "commands/first-use.md": "4f3c93e73e7709a7b0541e5ab155b6c144ec1204b70c9ffd109faff791924c38",
       "commands/status.md": "f8ac42f99066bfdc32b4cfb5d951d69ddddb23797483bb6af1a949943ce45c17",
       "qwen-extension.json": "9ddb1df2320dc2e94f2882aaee0a9b9ff9585d1aa7eb204dabdc081cefa09da2",
-      "readme/README_zh_Hans.md": "8b9c4197541166e6269c621964e88ec849f5ed402f6be392b3d34ca752875dfc"
+      "readme/README_zh_Hans.md": "a223e96016980182d29d83b161619a6662c4db89164d9bfd6661447c84a7551c"
     },
     "repo": "AceDataCloud/GPTImageQwenCode"
   },
   "happyhorse": {
-    "commit": "29b40d70ead7e0e4278bbb63b3fdf6c213bf7844",
+    "commit": "dedaafc4a244b10a31d1ac4c714455d64ad42b43",
     "files": {
       "LICENSE": "68a35d40b260157f66e583867b05233fd44a277c7164071965f93eff4c17f852",
       "QWEN.md": "b0047e842042165e6053f9cc5f03eb37d8bd7a1d6bca73da7a301b7efbd948b0",
-      "README.md": "6a732286140beb91ecbcb6ce9a1298bcbbd9d322bc5dc5ef398b6ba152936b4f",
+      "README.md": "529a80748568f65a07ffd6dc33842615f1e24eb810d9572839c5e976b820480a",
       "_assets/icon.jpg": "6327f60086572f962254ca00905184c090364d0c146c37a1831486e5b20afc9e",
       "_assets/icon.png": "eea32dcbeb033184d544fc26bd8ee49e5dc4feb81ff16eaa805249501382dd9c",
-      "_assets/tutorial/SOURCES.json": "919e973548adaf6a98236e3331c8bc0ba0168b2802736c04a4bf7eab169109f7",
-      "_assets/tutorial/create-api-key-en.png": "977c06780b36ca33f2fb3ba546e2594efe5895400e4cb58d842eb564c3bb09da",
+      "_assets/tutorial/SOURCES.json": "c5290c976b46d0d101c802665cacb47169c5b113b8e7bf0d97f31dd26eb54bec",
       "_assets/tutorial/get-api-key-en.png": "b63787f2bd15af82fef9ab61c99e11c454355ac86e91f7f94559386b795069b7",
       "_assets/tutorial/qwen-provider-preview.png": "57ecc3320c6f7d941c98475b498dcf29f235a2300c0fed4349671682ca8a2cc0",
       "commands/first-use.md": "8511401af9ae6b3b3bc9be7fc220d099f7b37e85d05a4622e0405abdf5e2dc28",
       "commands/status.md": "a995c952484c51fbc95e325d07003e5149fa9b70fa645d89cf2825a0673de129",
       "qwen-extension.json": "13ee566558c3f01f00212f2301b966cbd05bb6172153ce10a5c5d3baff07267c",
-      "readme/README_zh_Hans.md": "4b0138cda48c8505c989fe69d8c1b47f03a818bce82cf48407e30d38b68c3c68"
+      "readme/README_zh_Hans.md": "ed17b71f760e2e06bfd4e5745e8236207d0fd68d27631c51a535c0fd81d60642"
     },
     "repo": "AceDataCloud/HappyHorseQwenCode"
   },
@@ -115,20 +113,19 @@
     "repo": "AceDataCloud/MinimaxQwenCode"
   },
   "nano-banana": {
-    "commit": "e87921988384bea13922c9495cacf660788d45ea",
+    "commit": "132399e297c15a2f50f93c1884860f5dcf65f14c",
     "files": {
       "LICENSE": "68a35d40b260157f66e583867b05233fd44a277c7164071965f93eff4c17f852",
       "QWEN.md": "fb67e6c2f4a7fd25cac904d3fe7b595fdac16019bacbada0b080563f48999336",
-      "README.md": "be7f76419087536faaf8cb03ae688c5e03f5df111d5af6889751e31e17516583",
+      "README.md": "18ac57386d9265866cddff9137bcd095e58573c0481d9421348cb89ff92b5322",
       "_assets/icon.jpg": "047c3d1a8252a18ccfb65ac09f3f1e2a87ea70525db01fd54f5d70bc312d9814",
-      "_assets/tutorial/SOURCES.json": "919e973548adaf6a98236e3331c8bc0ba0168b2802736c04a4bf7eab169109f7",
-      "_assets/tutorial/create-api-key-en.png": "977c06780b36ca33f2fb3ba546e2594efe5895400e4cb58d842eb564c3bb09da",
+      "_assets/tutorial/SOURCES.json": "c5290c976b46d0d101c802665cacb47169c5b113b8e7bf0d97f31dd26eb54bec",
       "_assets/tutorial/get-api-key-en.png": "b63787f2bd15af82fef9ab61c99e11c454355ac86e91f7f94559386b795069b7",
       "_assets/tutorial/qwen-provider-preview.png": "57ecc3320c6f7d941c98475b498dcf29f235a2300c0fed4349671682ca8a2cc0",
       "commands/first-use.md": "0fd9ae70078c74b68e81113d3c6ffa495a7e03ae57270881f0de660c4e879518",
       "commands/status.md": "d8a63e8a27d2ffd696dfdb73a2d8b701ebeb867f6f549c8f105d46110a0c5b6d",
       "qwen-extension.json": "e2a4677fc50fa3f2620402594995a8b0a7ee60ee6d91422d886d9c878b880e2e",
-      "readme/README_zh_Hans.md": "e970e5b0edfb6a87e431470e9eb4d95c9ced4fc23b446489ed93286eea4576b5"
+      "readme/README_zh_Hans.md": "0754768b3820f9f7edf784c8c2851401ee870bb4dd658334278eb29b284e88fa"
     },
     "repo": "AceDataCloud/NanoBananaQwenCode"
   },
@@ -146,20 +143,19 @@
     "repo": "AceDataCloud/QwenImageQwenCode"
   },
   "seedance": {
-    "commit": "c476aba82eb66357429f0100647569f1ab0a7656",
+    "commit": "32698a5ba8f18404e53034fab7ca8dec24cdce65",
     "files": {
       "LICENSE": "68a35d40b260157f66e583867b05233fd44a277c7164071965f93eff4c17f852",
       "QWEN.md": "5aaa0633c376ab031c7e88d15081bf9cabfeef079ff43b7d81f9a9b833952da5",
-      "README.md": "45d8f48d1f40d243ac7f2b1e75359732b73854956b4e4a6e02c3ff9465a43cde",
+      "README.md": "a37112c227679bb14306dc9ef3f714b0af8f9df200c00d05c727856827c4ff87",
       "_assets/icon.png": "6a5b07c1d33d2910eb9fe1c8549874a004d13a0e75d9b30a7cfdc255c586a83d",
-      "_assets/tutorial/SOURCES.json": "919e973548adaf6a98236e3331c8bc0ba0168b2802736c04a4bf7eab169109f7",
-      "_assets/tutorial/create-api-key-en.png": "977c06780b36ca33f2fb3ba546e2594efe5895400e4cb58d842eb564c3bb09da",
+      "_assets/tutorial/SOURCES.json": "c5290c976b46d0d101c802665cacb47169c5b113b8e7bf0d97f31dd26eb54bec",
       "_assets/tutorial/get-api-key-en.png": "b63787f2bd15af82fef9ab61c99e11c454355ac86e91f7f94559386b795069b7",
       "_assets/tutorial/qwen-provider-preview.png": "57ecc3320c6f7d941c98475b498dcf29f235a2300c0fed4349671682ca8a2cc0",
       "commands/first-use.md": "7fed1fb56a3069b70dd03ed89e907d5a6cd24e5e24c53d7f70c19055c212c88a",
       "commands/status.md": "68d5fe17c83a89c4d9ecb93f47fe7e7021efc58bd3f6fce7af84bc1479565b60",
       "qwen-extension.json": "7496af5aa81e179a2c2d807ca3129dcb3abe5cd1777445573ca5fdea3e7f1eee",
-      "readme/README_zh_Hans.md": "2a54a8d37be8d7cffdb5be480bab6a08519c1f659e598b9dc7ae0af1b56a1d18"
+      "readme/README_zh_Hans.md": "9b481b3c625ee4927beff55a0c1654ff6c2bae0930ba0fd1faf09f9212367fd2"
     },
     "repo": "AceDataCloud/SeedanceQwenCode"
   },
@@ -188,20 +184,19 @@
     "repo": "AceDataCloud/SerpQwenCode"
   },
   "suno": {
-    "commit": "8f96f2a8991f332bcd84f7aac092d51ee4037a9c",
+    "commit": "eeaf950ff750d67030c51c17540857a3dde25818",
     "files": {
       "LICENSE": "68a35d40b260157f66e583867b05233fd44a277c7164071965f93eff4c17f852",
       "QWEN.md": "98902afd0de14991dfada5f2b43b4f8807ef04c6f4721d9f525ec709a54e777e",
-      "README.md": "993d9b9038f092ff303a120937798062fe0074ea4e656870b7a0b9cd64ab690a",
+      "README.md": "51ccdc18bcd5e39e2ad3d00142983aa44d2aa2a8064894e410bd02643502cf6f",
       "_assets/icon.jpg": "d2ccb1c0039519a68913ad447114f8f9ecca161ffc2105cd61c414e06f8747d9",
-      "_assets/tutorial/SOURCES.json": "919e973548adaf6a98236e3331c8bc0ba0168b2802736c04a4bf7eab169109f7",
-      "_assets/tutorial/create-api-key-en.png": "977c06780b36ca33f2fb3ba546e2594efe5895400e4cb58d842eb564c3bb09da",
+      "_assets/tutorial/SOURCES.json": "c5290c976b46d0d101c802665cacb47169c5b113b8e7bf0d97f31dd26eb54bec",
       "_assets/tutorial/get-api-key-en.png": "b63787f2bd15af82fef9ab61c99e11c454355ac86e91f7f94559386b795069b7",
       "_assets/tutorial/qwen-provider-preview.png": "57ecc3320c6f7d941c98475b498dcf29f235a2300c0fed4349671682ca8a2cc0",
       "commands/first-use.md": "bea0a21fc9a0720b6b36a3b204b3a9209f21161279ffaa6590733d33fc50bf1a",
       "commands/status.md": "48821504f3e02a557ee35a93299ce3e950a05bd9bb074091ce198a694ebe5902",
       "qwen-extension.json": "d0abf351d80d6164a823492121f25c960d2007bcc3e46caa6a62e4aa2d4f27fe",
-      "readme/README_zh_Hans.md": "5461d77999adc3be0a34b3fbc8361c6625f63b349e50d4da464e8bb58640333c"
+      "readme/README_zh_Hans.md": "323a5f5dcd22b3d7c1464d80fb98c3015ad6e440c899af0fe456a0e10792c24d"
     },
     "repo": "AceDataCloud/SunoQwenCode"
   },

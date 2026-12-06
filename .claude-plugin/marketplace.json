@@ -17,7 +17,7 @@
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/SunoQwenCode/tree/8f96f2a8991f332bcd84f7aac092d51ee4037a9c",
+      "homepage": "https://github.com/AceDataCloud/SunoQwenCode/tree/eeaf950ff750d67030c51c17540857a3dde25818",
       "source": "./extensions/suno",
       "category": "music",
       "keywords": [
@@ -37,7 +37,7 @@
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/SeedanceQwenCode/tree/c476aba82eb66357429f0100647569f1ab0a7656",
+      "homepage": "https://github.com/AceDataCloud/SeedanceQwenCode/tree/32698a5ba8f18404e53034fab7ca8dec24cdce65",
       "source": "./extensions/seedance",
       "category": "video",
       "keywords": [
@@ -57,7 +57,7 @@
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/HappyHorseQwenCode/tree/29b40d70ead7e0e4278bbb63b3fdf6c213bf7844",
+      "homepage": "https://github.com/AceDataCloud/HappyHorseQwenCode/tree/dedaafc4a244b10a31d1ac4c714455d64ad42b43",
       "source": "./extensions/happyhorse",
       "category": "video",
       "keywords": [
@@ -77,7 +77,7 @@
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/GPTImageQwenCode/tree/649c3aa56fabda7a1ff7e14dadbc5beaf698f00d",
+      "homepage": "https://github.com/AceDataCloud/GPTImageQwenCode/tree/205bcd926f450819919ef4163875548d9bb55459",
       "source": "./extensions/gpt-image",
       "category": "images",
       "keywords": [
@@ -97,7 +97,7 @@
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/NanoBananaQwenCode/tree/e87921988384bea13922c9495cacf660788d45ea",
+      "homepage": "https://github.com/AceDataCloud/NanoBananaQwenCode/tree/132399e297c15a2f50f93c1884860f5dcf65f14c",
       "source": "./extensions/nano-banana",
       "category": "images",
       "keywords": [
