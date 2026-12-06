@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Independent native Qwen service extensions from Ace Data Cloud. Add this source to discover and install individual services.",
-    "version": "0.6.1"
+    "version": "0.6.2"
   },
   "plugins": [
     {
