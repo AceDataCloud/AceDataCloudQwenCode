@@ -31,14 +31,14 @@
       "songs"
     ],
     "dify": "SunoDify",
-    "icon": "https://github.com/AceDataCloud/SunoQwenCode/blob/204b5fa4de182034cdbcdbcabe4d1322d198d010/_assets/icon.jpg",
+    "icon": "https://github.com/AceDataCloud/SunoQwenCode/blob/8f96f2a8991f332bcd84f7aac092d51ee4037a9c/_assets/icon.jpg",
     "env": "ACE_SUNO_API_TOKEN",
     "name": "suno-by-ace-data-cloud",
     "icon_path": "_assets/icon.jpg",
-    "head": "204b5fa4de182034cdbcdbcabe4d1322d198d010",
-    "pr": "https://github.com/AceDataCloud/SunoQwenCode/pull/4",
-    "version": "0.1.0-rc.3",
-    "release": "https://github.com/AceDataCloud/SunoQwenCode/releases/tag/v0.1.0-rc.3"
+    "head": "8f96f2a8991f332bcd84f7aac092d51ee4037a9c",
+    "pr": "https://github.com/AceDataCloud/SunoQwenCode/pull/5",
+    "version": "0.1.0-rc.4",
+    "release": "https://github.com/AceDataCloud/SunoQwenCode/releases/tag/v0.1.0-rc.4"
   },
   {
     "repo": "SeedanceQwenCode",
@@ -73,14 +73,14 @@
       "image-to-video"
     ],
     "dify": "SeedanceDify",
-    "icon": "https://github.com/AceDataCloud/SeedanceQwenCode/blob/0ef2ab61852f341aaa74b169699c52a8f1f12ee0/_assets/icon.png",
+    "icon": "https://github.com/AceDataCloud/SeedanceQwenCode/blob/c476aba82eb66357429f0100647569f1ab0a7656/_assets/icon.png",
     "env": "ACE_SEEDANCE_API_TOKEN",
     "name": "seedance-by-ace-data-cloud",
     "icon_path": "_assets/icon.png",
-    "head": "0ef2ab61852f341aaa74b169699c52a8f1f12ee0",
-    "pr": "https://github.com/AceDataCloud/SeedanceQwenCode/pull/4",
-    "version": "0.1.0-rc.3",
-    "release": "https://github.com/AceDataCloud/SeedanceQwenCode/releases/tag/v0.1.0-rc.3"
+    "head": "c476aba82eb66357429f0100647569f1ab0a7656",
+    "pr": "https://github.com/AceDataCloud/SeedanceQwenCode/pull/5",
+    "version": "0.1.0-rc.4",
+    "release": "https://github.com/AceDataCloud/SeedanceQwenCode/releases/tag/v0.1.0-rc.4"
   },
   {
     "repo": "HappyHorseQwenCode",
@@ -156,14 +156,14 @@
       "image-editing"
     ],
     "dify": null,
-    "icon": "https://github.com/AceDataCloud/GPTImageQwenCode/blob/b4cbfeab4061c669d97fc400fea25d53c8027f8c/_assets/icon.png",
+    "icon": "https://github.com/AceDataCloud/GPTImageQwenCode/blob/649c3aa56fabda7a1ff7e14dadbc5beaf698f00d/_assets/icon.png",
     "env": "ACE_GPT_IMAGE_API_TOKEN",
     "name": "gpt-image-by-ace-data-cloud",
     "icon_path": "_assets/icon.png",
-    "head": "b4cbfeab4061c669d97fc400fea25d53c8027f8c",
-    "pr": "https://github.com/AceDataCloud/GPTImageQwenCode/pull/5",
-    "version": "0.1.0-rc.4",
-    "release": "https://github.com/AceDataCloud/GPTImageQwenCode/releases/tag/v0.1.0-rc.4",
+    "head": "649c3aa56fabda7a1ff7e14dadbc5beaf698f00d",
+    "pr": "https://github.com/AceDataCloud/GPTImageQwenCode/pull/6",
+    "version": "0.1.0-rc.5",
+    "release": "https://github.com/AceDataCloud/GPTImageQwenCode/releases/tag/v0.1.0-rc.5",
     "transport": "stdio",
     "profile": "gpt-image",
     "package_version": "2026.10.19.5"
@@ -198,14 +198,14 @@
       "image-editing"
     ],
     "dify": "NanoBananaDify",
-    "icon": "https://github.com/AceDataCloud/NanoBananaQwenCode/blob/f4ed7441f2ea442201e4c87f20643f29c1879551/_assets/icon.jpg",
+    "icon": "https://github.com/AceDataCloud/NanoBananaQwenCode/blob/e87921988384bea13922c9495cacf660788d45ea/_assets/icon.jpg",
     "env": "ACE_NANO_BANANA_API_TOKEN",
     "name": "nano-banana-by-ace-data-cloud",
     "icon_path": "_assets/icon.jpg",
-    "head": "f4ed7441f2ea442201e4c87f20643f29c1879551",
-    "pr": "https://github.com/AceDataCloud/NanoBananaQwenCode/pull/4",
-    "version": "0.1.0-rc.3",
-    "release": "https://github.com/AceDataCloud/NanoBananaQwenCode/releases/tag/v0.1.0-rc.3"
+    "head": "e87921988384bea13922c9495cacf660788d45ea",
+    "pr": "https://github.com/AceDataCloud/NanoBananaQwenCode/pull/5",
+    "version": "0.1.0-rc.4",
+    "release": "https://github.com/AceDataCloud/NanoBananaQwenCode/releases/tag/v0.1.0-rc.4"
   },
   {
     "repo": "ACEMusicQwenCode",
@@ -247,13 +247,13 @@
     ],
     "env": "ACEDATACLOUD_ACEMUSIC_TOKEN",
     "name": "ace-music-by-ace-data-cloud",
-    "head": "607eaf57585f6c960152ede947e769ac4c8cfe1f",
-    "pr": "https://github.com/AceDataCloud/ACEMusicQwenCode/pull/3",
-    "version": "0.1.2",
-    "release": "https://github.com/AceDataCloud/ACEMusicQwenCode/releases/tag/v0.1.2",
+    "head": "5bf01dce740ad71eb3ebae422cd8449af67c99f0",
+    "pr": "https://github.com/AceDataCloud/ACEMusicQwenCode/pull/4",
+    "version": "0.1.3",
+    "release": "https://github.com/AceDataCloud/ACEMusicQwenCode/releases/tag/v0.1.3",
     "transport": "http",
     "icon_path": "_assets/icon.png",
-    "icon": "https://github.com/AceDataCloud/ACEMusicQwenCode/blob/607eaf57585f6c960152ede947e769ac4c8cfe1f/_assets/icon.png"
+    "icon": "https://github.com/AceDataCloud/ACEMusicQwenCode/blob/5bf01dce740ad71eb3ebae422cd8449af67c99f0/_assets/icon.png"
   },
   {
     "repo": "SerpQwenCode",

@@ -6,18 +6,18 @@
   },
   "metadata": {
     "description": "Independent native Qwen service extensions from Ace Data Cloud. Add this source to discover and install individual services.",
-    "version": "0.6.0"
+    "version": "0.6.1"
   },
   "plugins": [
     {
       "name": "suno-by-ace-data-cloud",
       "description": "Generate Suno music and retrieve completed audio through Ace Data Cloud. Source prerelease: official Qwen native credential fix #14544 is not released; synthetic setup only.",
-      "version": "0.1.0-rc.3",
+      "version": "0.1.0-rc.4",
       "author": {
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/SunoQwenCode/tree/204b5fa4de182034cdbcdbcabe4d1322d198d010",
+      "homepage": "https://github.com/AceDataCloud/SunoQwenCode/tree/8f96f2a8991f332bcd84f7aac092d51ee4037a9c",
       "source": "./extensions/suno",
       "category": "music",
       "keywords": [
@@ -32,12 +32,12 @@
     {
       "name": "seedance-by-ace-data-cloud",
       "description": "Generate Seedance videos and retrieve the same task through Ace Data Cloud. Source prerelease: official Qwen native credential fix #14544 is not released; synthetic setup only.",
-      "version": "0.1.0-rc.3",
+      "version": "0.1.0-rc.4",
       "author": {
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/SeedanceQwenCode/tree/0ef2ab61852f341aaa74b169699c52a8f1f12ee0",
+      "homepage": "https://github.com/AceDataCloud/SeedanceQwenCode/tree/c476aba82eb66357429f0100647569f1ab0a7656",
       "source": "./extensions/seedance",
       "category": "video",
       "keywords": [
@@ -72,12 +72,12 @@
     {
       "name": "gpt-image-by-ace-data-cloud",
       "description": "GPT Image generation, editing and task retrieval through Ace Data Cloud. Dedicated five-tool stdio profile; requires uv/uvx and Python 3.10+. Source RC: official Qwen fix #14544 remains unreleased; synthetic setup only.",
-      "version": "0.1.0-rc.4",
+      "version": "0.1.0-rc.5",
       "author": {
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/GPTImageQwenCode/tree/b4cbfeab4061c669d97fc400fea25d53c8027f8c",
+      "homepage": "https://github.com/AceDataCloud/GPTImageQwenCode/tree/649c3aa56fabda7a1ff7e14dadbc5beaf698f00d",
       "source": "./extensions/gpt-image",
       "category": "images",
       "keywords": [
@@ -92,12 +92,12 @@
     {
       "name": "nano-banana-by-ace-data-cloud",
       "description": "Generate and edit Nano Banana images through Ace Data Cloud; query the same task for results. Source prerelease: official Qwen native credential fix #14544 is not released; synthetic setup only.",
-      "version": "0.1.0-rc.3",
+      "version": "0.1.0-rc.4",
       "author": {
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/NanoBananaQwenCode/tree/f4ed7441f2ea442201e4c87f20643f29c1879551",
+      "homepage": "https://github.com/AceDataCloud/NanoBananaQwenCode/tree/e87921988384bea13922c9495cacf660788d45ea",
       "source": "./extensions/nano-banana",
       "category": "images",
       "keywords": [
@@ -112,12 +112,12 @@
     {
       "name": "ace-music-by-ace-data-cloud",
       "description": "Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "author": {
         "name": "Ace Data Cloud",
         "email": "dev@acedata.cloud"
       },
-      "homepage": "https://github.com/AceDataCloud/ACEMusicQwenCode/tree/607eaf57585f6c960152ede947e769ac4c8cfe1f",
+      "homepage": "https://github.com/AceDataCloud/ACEMusicQwenCode/tree/5bf01dce740ad71eb3ebae422cd8449af67c99f0",
       "source": "./extensions/acemusic",
       "category": "music",
       "keywords": [
