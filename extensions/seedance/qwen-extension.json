@@ -1,6 +1,6 @@
 {
   "name": "seedance-by-ace-data-cloud",
-  "version": "0.1.0-rc.3",
+  "version": "0.1.0-rc.4",
   "displayName": "Seedance",
   "description": "Generate Seedance videos and retrieve the same task through Ace Data Cloud.",
   "contextFileName": "QWEN.md",

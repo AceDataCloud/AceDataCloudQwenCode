@@ -36,7 +36,7 @@ These three native extensions start a pinned MCP package locally with `uvx`. Giv
 | <img src="extensions/seedream/assets/icon.png" width="28" alt=""> [Seedream](https://github.com/AceDataCloud/SeedreamQwenCode/tree/8ce06723fa88dad66050a8c274fd398300bdfcd3) | `seedream-by-ace-data-cloud` | `seedream_list_models` | 6 |
 | <img src="extensions/fish/assets/icon.png" width="28" alt=""> [Fish Audio](https://github.com/AceDataCloud/FishAudioQwenCode/tree/99795fae0704e6aab5e9bd04b7638c951157616b) | `fish-audio-by-ace-data-cloud` | `fish_get_usage_guide` | 4 |
 
-<img src="extensions/acemusic/_assets/icon.png" width="28" alt=""> ACE Music uses a process-environment token injected through your secret manager. Qwen Code 0.28.3 was verified to install the extension and attach that token to MCP initialization against a loopback receiver. The historical native *stored setting* limitation below applies to the older five packages. [ACE Music extension at its catalog revision](https://github.com/AceDataCloud/ACEMusicQwenCode/tree/607eaf57585f6c960152ede947e769ac4c8cfe1f)
+<img src="extensions/acemusic/_assets/icon.png" width="28" alt=""> ACE Music uses a process-environment token injected through your secret manager. Qwen Code 0.28.3 was verified to install the extension and attach that token to MCP initialization against a loopback receiver. The historical native *stored setting* limitation below applies to the older five packages. [ACE Music extension at its catalog revision](https://github.com/AceDataCloud/ACEMusicQwenCode/tree/5bf01dce740ad71eb3ebae422cd8449af67c99f0)
 
 **Runtime blocker / 运行阻塞（2026-10-18）:** Qwen 0.25.2 stores the native sensitive setting but does not expand it into MCP HTTP Headers or stdio environment references. Upstream confirmed: https://github.com/QwenLM/qwen-code/issues/14532 . These candidates are not yet ready for real authenticated media calls; install/discovery alone is not success. 原生敏感设置加载修复未发布前，不声称可鉴权调用。
 
@@ -92,11 +92,11 @@ The catalog contains relative snapshots pinned to each service source. Marketpla
 
 | Service | Independent source | Merged source PR |
 |---|---|---|
-| <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> Suno | [SunoQwenCode](https://github.com/AceDataCloud/SunoQwenCode/tree/204b5fa4de182034cdbcdbcabe4d1322d198d010) | https://github.com/AceDataCloud/SunoQwenCode/pull/2 |
-| <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> Seedance | [SeedanceQwenCode](https://github.com/AceDataCloud/SeedanceQwenCode/tree/0ef2ab61852f341aaa74b169699c52a8f1f12ee0) | https://github.com/AceDataCloud/SeedanceQwenCode/pull/2 |
+| <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> Suno | [SunoQwenCode](https://github.com/AceDataCloud/SunoQwenCode/tree/8f96f2a8991f332bcd84f7aac092d51ee4037a9c) | https://github.com/AceDataCloud/SunoQwenCode/pull/2 |
+| <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> Seedance | [SeedanceQwenCode](https://github.com/AceDataCloud/SeedanceQwenCode/tree/c476aba82eb66357429f0100647569f1ab0a7656) | https://github.com/AceDataCloud/SeedanceQwenCode/pull/2 |
 | <img src="extensions/happyhorse/_assets/icon.png" width="28" alt=""> HappyHorse | [HappyHorseQwenCode](https://github.com/AceDataCloud/HappyHorseQwenCode/tree/29b40d70ead7e0e4278bbb63b3fdf6c213bf7844) | https://github.com/AceDataCloud/HappyHorseQwenCode/pull/2 |
-| <img src="extensions/gpt-image/_assets/icon.png" width="28" alt=""> GPT Image | [GPTImageQwenCode](https://github.com/AceDataCloud/GPTImageQwenCode/tree/b4cbfeab4061c669d97fc400fea25d53c8027f8c) | https://github.com/AceDataCloud/GPTImageQwenCode/pull/3 |
-| <img src="extensions/nano-banana/_assets/icon.jpg" width="28" alt=""> Nano Banana | [NanoBananaQwenCode](https://github.com/AceDataCloud/NanoBananaQwenCode/tree/f4ed7441f2ea442201e4c87f20643f29c1879551) | https://github.com/AceDataCloud/NanoBananaQwenCode/pull/2 |
+| <img src="extensions/gpt-image/_assets/icon.png" width="28" alt=""> GPT Image | [GPTImageQwenCode](https://github.com/AceDataCloud/GPTImageQwenCode/tree/649c3aa56fabda7a1ff7e14dadbc5beaf698f00d) | https://github.com/AceDataCloud/GPTImageQwenCode/pull/3 |
+| <img src="extensions/nano-banana/_assets/icon.jpg" width="28" alt=""> Nano Banana | [NanoBananaQwenCode](https://github.com/AceDataCloud/NanoBananaQwenCode/tree/e87921988384bea13922c9495cacf660788d45ea) | https://github.com/AceDataCloud/NanoBananaQwenCode/pull/2 |
 
 A normal direct install is `qwen extensions install AceDataCloud/<Service>QwenCode`; append `--ref <release-tag>` to install the pinned service version. On an unfixed official CLI, enter only a synthetic placeholder and do not invoke business tools.
 
