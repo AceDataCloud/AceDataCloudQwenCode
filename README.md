@@ -92,11 +92,11 @@ The catalog contains relative snapshots pinned to each service source. Marketpla
 
 | Service | Independent source | Merged source PR |
 |---|---|---|
-| <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> Suno | [SunoQwenCode](https://github.com/AceDataCloud/SunoQwenCode/tree/8f96f2a8991f332bcd84f7aac092d51ee4037a9c) | https://github.com/AceDataCloud/SunoQwenCode/pull/2 |
-| <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> Seedance | [SeedanceQwenCode](https://github.com/AceDataCloud/SeedanceQwenCode/tree/c476aba82eb66357429f0100647569f1ab0a7656) | https://github.com/AceDataCloud/SeedanceQwenCode/pull/2 |
-| <img src="extensions/happyhorse/_assets/icon.png" width="28" alt=""> HappyHorse | [HappyHorseQwenCode](https://github.com/AceDataCloud/HappyHorseQwenCode/tree/29b40d70ead7e0e4278bbb63b3fdf6c213bf7844) | https://github.com/AceDataCloud/HappyHorseQwenCode/pull/2 |
-| <img src="extensions/gpt-image/_assets/icon.png" width="28" alt=""> GPT Image | [GPTImageQwenCode](https://github.com/AceDataCloud/GPTImageQwenCode/tree/649c3aa56fabda7a1ff7e14dadbc5beaf698f00d) | https://github.com/AceDataCloud/GPTImageQwenCode/pull/3 |
-| <img src="extensions/nano-banana/_assets/icon.jpg" width="28" alt=""> Nano Banana | [NanoBananaQwenCode](https://github.com/AceDataCloud/NanoBananaQwenCode/tree/e87921988384bea13922c9495cacf660788d45ea) | https://github.com/AceDataCloud/NanoBananaQwenCode/pull/2 |
+| <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> Suno | [SunoQwenCode](https://github.com/AceDataCloud/SunoQwenCode/tree/eeaf950ff750d67030c51c17540857a3dde25818) | https://github.com/AceDataCloud/SunoQwenCode/pull/2 |
+| <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> Seedance | [SeedanceQwenCode](https://github.com/AceDataCloud/SeedanceQwenCode/tree/32698a5ba8f18404e53034fab7ca8dec24cdce65) | https://github.com/AceDataCloud/SeedanceQwenCode/pull/2 |
+| <img src="extensions/happyhorse/_assets/icon.png" width="28" alt=""> HappyHorse | [HappyHorseQwenCode](https://github.com/AceDataCloud/HappyHorseQwenCode/tree/dedaafc4a244b10a31d1ac4c714455d64ad42b43) | https://github.com/AceDataCloud/HappyHorseQwenCode/pull/2 |
+| <img src="extensions/gpt-image/_assets/icon.png" width="28" alt=""> GPT Image | [GPTImageQwenCode](https://github.com/AceDataCloud/GPTImageQwenCode/tree/205bcd926f450819919ef4163875548d9bb55459) | https://github.com/AceDataCloud/GPTImageQwenCode/pull/3 |
+| <img src="extensions/nano-banana/_assets/icon.jpg" width="28" alt=""> Nano Banana | [NanoBananaQwenCode](https://github.com/AceDataCloud/NanoBananaQwenCode/tree/132399e297c15a2f50f93c1884860f5dcf65f14c) | https://github.com/AceDataCloud/NanoBananaQwenCode/pull/2 |
 
 A normal direct install is `qwen extensions install AceDataCloud/<Service>QwenCode`; append `--ref <release-tag>` to install the pinned service version. On an unfixed official CLI, enter only a synthetic placeholder and do not invoke business tools.
 
@@ -107,8 +107,6 @@ GPT Image requires **uv/uvx and Python 3.10+** and launches the existing publish
 [Register or sign in → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen). Open **General application** and copy its API key, or create a separate Token with the chosen service's permissions. Review [current prices and balance](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen). After a fixed official CLI is verified, paste the raw Token into the native extension's hidden **Ace Data Cloud API Token** prompt; never into chat, exported manifests or command arguments.
 
 ![Actual Ace Key controls](_assets/tutorial/get-api-key-en.png)
-
-![Create a dedicated key](_assets/tutorial/create-api-key-en.png)
 
 Real shared Ace application UI screenshots, SunoDify source pinned 2026-10-07; reused 2026-10-18 with no visible real credentials. The service READMEs include exact steps, platform screenshots/reference boundaries and same-task status commands.
 
