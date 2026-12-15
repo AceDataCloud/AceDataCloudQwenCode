@@ -92,7 +92,7 @@ The catalog contains relative snapshots pinned to each service source. Marketpla
 
 | Service | Independent source | Merged source PR |
 |---|---|---|
-| <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> Suno | [SunoQwenCode](https://github.com/AceDataCloud/SunoQwenCode/tree/eeaf950ff750d67030c51c17540857a3dde25818) | https://github.com/AceDataCloud/SunoQwenCode/pull/2 |
+| <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> Suno | [SunoQwenCode](https://github.com/AceDataCloud/SunoQwenCode/tree/32d88333bc93795952b653a2fbcb30466841e7b5) | https://github.com/AceDataCloud/SunoQwenCode/pull/2 |
 | <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> Seedance | [SeedanceQwenCode](https://github.com/AceDataCloud/SeedanceQwenCode/tree/32698a5ba8f18404e53034fab7ca8dec24cdce65) | https://github.com/AceDataCloud/SeedanceQwenCode/pull/2 |
 | <img src="extensions/happyhorse/_assets/icon.png" width="28" alt=""> HappyHorse | [HappyHorseQwenCode](https://github.com/AceDataCloud/HappyHorseQwenCode/tree/dedaafc4a244b10a31d1ac4c714455d64ad42b43) | https://github.com/AceDataCloud/HappyHorseQwenCode/pull/2 |
 | <img src="extensions/gpt-image/_assets/icon.png" width="28" alt=""> GPT Image | [GPTImageQwenCode](https://github.com/AceDataCloud/GPTImageQwenCode/tree/205bcd926f450819919ef4163875548d9bb55459) | https://github.com/AceDataCloud/GPTImageQwenCode/pull/3 |

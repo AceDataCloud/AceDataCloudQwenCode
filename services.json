@@ -31,13 +31,13 @@
       "songs"
     ],
     "dify": "SunoDify",
-    "icon": "https://github.com/AceDataCloud/SunoQwenCode/blob/eeaf950ff750d67030c51c17540857a3dde25818/_assets/icon.jpg",
+    "icon": "https://github.com/AceDataCloud/SunoQwenCode/blob/32d88333bc93795952b653a2fbcb30466841e7b5/_assets/icon.jpg",
     "env": "ACE_SUNO_API_TOKEN",
     "name": "suno-by-ace-data-cloud",
     "icon_path": "_assets/icon.jpg",
-    "head": "eeaf950ff750d67030c51c17540857a3dde25818",
+    "head": "32d88333bc93795952b653a2fbcb30466841e7b5",
     "pr": "https://github.com/AceDataCloud/SunoQwenCode/pull/6",
-    "version": "0.1.0-rc.4",
+    "version": "0.1.0-rc.5",
     "release": "https://github.com/AceDataCloud/SunoQwenCode/releases/tag/v0.1.0-rc.4"
   },
   {

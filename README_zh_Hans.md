@@ -51,7 +51,7 @@ qwen extensions sources add https://github.com/AceDataCloud/AceDataCloudQwenCode
 
 请使用仓库 URL。Qwen Code 0.29.0 可以添加 raw JSON 来源，但无法通过该 raw URL 安装其中的相对路径条目；如之前添加过 raw 来源，请先移除并改用仓库 URL。
 
-- <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> **Suno**：[SunoQwenCode 中文教程](https://github.com/AceDataCloud/SunoQwenCode/blob/eeaf950ff750d67030c51c17540857a3dde25818/readme/README_zh_Hans.md)，实现 PR https://github.com/AceDataCloud/SunoQwenCode/pull/2。
+- <img src="extensions/suno/_assets/icon.jpg" width="28" alt=""> **Suno**：[SunoQwenCode 中文教程](https://github.com/AceDataCloud/SunoQwenCode/blob/32d88333bc93795952b653a2fbcb30466841e7b5/readme/README_zh_Hans.md)，实现 PR https://github.com/AceDataCloud/SunoQwenCode/pull/2。
 - <img src="extensions/seedance/_assets/icon.png" width="28" alt=""> **Seedance**：[SeedanceQwenCode 中文教程](https://github.com/AceDataCloud/SeedanceQwenCode/blob/32698a5ba8f18404e53034fab7ca8dec24cdce65/readme/README_zh_Hans.md)，实现 PR https://github.com/AceDataCloud/SeedanceQwenCode/pull/2。
 - <img src="extensions/happyhorse/_assets/icon.png" width="28" alt=""> **HappyHorse**：[HappyHorseQwenCode 中文教程](https://github.com/AceDataCloud/HappyHorseQwenCode/blob/dedaafc4a244b10a31d1ac4c714455d64ad42b43/readme/README_zh_Hans.md)，实现 PR https://github.com/AceDataCloud/HappyHorseQwenCode/pull/2。
 - <img src="extensions/gpt-image/_assets/icon.png" width="28" alt=""> **GPT Image**：[GPTImageQwenCode 中文教程](https://github.com/AceDataCloud/GPTImageQwenCode/blob/205bcd926f450819919ef4163875548d9bb55459/readme/README_zh_Hans.md)，实现 PR https://github.com/AceDataCloud/GPTImageQwenCode/pull/3。
